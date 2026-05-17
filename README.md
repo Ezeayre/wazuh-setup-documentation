@@ -73,9 +73,9 @@ sudo systemctl enable wazuh-dashboard
 - **Usuario:** admin
 - **Contraseña:** La generada durante la instalación
 
-![Wazuh Login](screenshots/Screenshot_2026-05-17_192633.png)
+![Wazuh Login](./screenshots/Screenshot_2026-05-17_192633.png)
 
-![Wazuh Dashboard](screenshots/Screenshot_2026-05-17_192721.png)
+![Wazuh Dashboard](./screenshots/Screenshot_2026-05-17_192721.png)
 
 ## Instalación de Agents
 
@@ -109,7 +109,7 @@ Ambos agents están activos y enviando eventos al Manager:
 - **Agent 002:** LAPTOP-PN8U8Q5P (192.168.172.1) - Activo
 - **Cobertura:** 100%
 
-![Agents Conectados](screenshots/Screenshot_2026-05-17_192817.png)
+![Agents Conectados](./screenshots/Screenshot_2026-05-17_192817.png)
 
 ## Eventos Recolectados
 
@@ -122,7 +122,7 @@ Wazuh recolecta automáticamente:
 
 Total de eventos procesados: **293 eventos en 24 horas**
 
-![Events](screenshots/Screenshot_2026-05-17_192908.png)
+![Events](./screenshots/Screenshot_2026-05-17_192908.png)
 
 ## Detalles de un Evento
 
@@ -133,7 +133,7 @@ Cada evento contiene información detallada:
 - Tipo de evento
 - Datos específicos del evento
 
-![Event Details](screenshots/Screenshot_2026-05-17_192942.png)
+![Event Details](./screenshots/Screenshot_2026-05-17_192942.png)
 
 ## Características principales
 
